@@ -1,0 +1,2 @@
+|sirial no.|components|Electrical|Mechanical|
+|1|Micro controller|
