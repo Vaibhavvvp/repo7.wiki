@@ -1,2 +1,7 @@
-|sirial no.|components|Electrical|Mechanical|
-|1|Micro controller|
+|sirial no.|components|Electrical|Mechanical|Application|
+|1|Micro controller|y||Micro controller is used to controller all other elcronic devices llike servo motors and Dc motors.|
+|2|Dc motor|y|||Dc motor used to mix the things (like cement,sand,stone).|
+|3|Servo motor|y||It is used in working mechanism of flaps|
+|4|Jumper wires||It is used to connect different electrical components|
+|5|5v Adaptor|y||It is used to provide power sully to electronic components|
+|6|Scrwes||y|It is used to 
